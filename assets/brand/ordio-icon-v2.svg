@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E40AF"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="sheen2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arc2" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D9F7FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="992" height="992" rx="232" fill="url(#bg2)"/>
+  <rect x="16" y="16" width="992" height="992" rx="232" fill="url(#sheen2)"/>
+
+  <!-- Segmented O: four rounded arcs, gaps on the diagonals -->
+  <g transform="rotate(-24 512 512)">
+    <circle cx="512" cy="512" r="196" fill="none" stroke="url(#arc2)" stroke-width="112"
+            stroke-linecap="round" stroke-dasharray="164.2 143.68"/>
+  </g>
+  <circle cx="512" cy="512" r="34" fill="#FFFFFF" fill-opacity="0.92"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="0.55" stop-color="#FFF7EC"/>
+      <stop offset="1" stop-color="#FFE8D2"/>
+    </linearGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="t4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="t6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDA4AF"/><stop offset="1" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="t7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="t8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="t9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB923C"/><stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="992" height="992" rx="232" fill="url(#bg4)"/>
+  <rect x="22" y="22" width="980" height="980" rx="226" fill="none" stroke="#EAD9C2" stroke-width="4" stroke-opacity="0.7"/>
+
+  <!-- Mosaic O: eight rounded tiles around an empty centre -->
+  <rect x="232" y="232" width="168" height="168" rx="54" fill="url(#t1)"/>
+  <rect x="428" y="232" width="168" height="168" rx="54" fill="url(#t2)"/>
+  <rect x="624" y="232" width="168" height="168" rx="54" fill="url(#t3)"/>
+
+  <rect x="232" y="428" width="168" height="168" rx="54" fill="url(#t4)"/>
+  <rect x="624" y="428" width="168" height="168" rx="54" fill="url(#t6)"/>
+
+  <rect x="232" y="624" width="168" height="168" rx="54" fill="url(#t7)"/>
+  <rect x="428" y="624" width="168" height="168" rx="54" fill="url(#t8)"/>
+  <rect x="624" y="624" width="168" height="168" rx="54" fill="url(#t9)"/>
+
+  <!-- Soft top highlights -->
+  <g fill="#FFFFFF" fill-opacity="0.18">
+    <rect x="248" y="244" width="136" height="44" rx="22"/>
+    <rect x="444" y="244" width="136" height="44" rx="22"/>
+    <rect x="640" y="244" width="136" height="44" rx="22"/>
+    <rect x="248" y="440" width="136" height="44" rx="22"/>
+    <rect x="640" y="440" width="136" height="44" rx="22"/>
+    <rect x="248" y="636" width="136" height="44" rx="22"/>
+    <rect x="444" y="636" width="136" height="44" rx="22"/>
+    <rect x="640" y="636" width="136" height="44" rx="22"/>
+  </g>
+</svg>
