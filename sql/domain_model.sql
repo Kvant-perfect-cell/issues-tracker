@@ -7,7 +7,7 @@ CREATE TABLE users (
 
 CREATE TABLE projects (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    name VARCHAR(255) NOT NULL CHECK (LENGTH(TRIM(display_name)) > 0),
+    display_name VARCHAR(255) NOT NULL CHECK (LENGTH(TRIM(display_name)) > 0),
     description TEXT,
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
@@ -40,7 +40,7 @@ ON invitations (invited_user_id);
 CREATE TABLE tabs (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     project_id BIGINT NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
-    name VARCHAR(255) NOT NULL,
+    display_name VARCHAR(255) NOT NULL,
     description TEXT,
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     position INTEGER NOT NULL CHECK (position >= 0),
@@ -53,7 +53,7 @@ CREATE TABLE tabs (
 CREATE TABLE sections (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     tab_id BIGINT NOT NULL REFERENCES tabs(id) ON DELETE CASCADE,
-    name VARCHAR(255) NOT NULL,
+    display_name VARCHAR(255) NOT NULL,
     description TEXT,
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     position INTEGER NOT NULL CHECK (position >= 0),
@@ -66,7 +66,7 @@ CREATE TABLE sections (
 CREATE TABLE tasks (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     section_id BIGINT NOT NULL REFERENCES sections(id) ON DELETE CASCADE,
-    title VARCHAR(255) NOT NULL,
+    display_name VARCHAR(255) NOT NULL,
     description TEXT,
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     created_by BIGINT NOT NULL REFERENCES users(id),
@@ -94,6 +94,7 @@ CREATE TABLE attachments (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     task_id BIGINT NOT NULL REFERENCES tasks(id) ON DELETE CASCADE,
     file_name TEXT NOT NULL,
+    file_description TEXT,
     file_size BIGINT NOT NULL CHECK (file_size BETWEEN 1 AND 20000000),
     mime_type VARCHAR(255) NOT NULL,
     storage_key TEXT NOT NULL UNIQUE,
